@@ -5,6 +5,9 @@
 | Otus | nimi | paino | korkeus |
 |:---:|:---:|:---:|:---:|
 | Lammas | Mauri | 55 kg | 57 cm | 
+| Koira | Rauno | 45 kg | 57 cm |
+| Kissa | Sylvit | 5 kg | 35 cm |
+
  
 * [Tästä kissan kotiin](kissan_koti)
 * [Tästä koiran kotiin](koiran_koti)
