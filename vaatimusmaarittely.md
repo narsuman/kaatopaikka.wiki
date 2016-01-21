@@ -67,7 +67,7 @@ Sidosryhmät (esimerkkejä)
 * [Linkki sidosryhmän omaan sivuun]()
 * Mungo consulting Oy, Palvelun tarjoaja
 
-![](https://www.lucidchart.com/publicSegments/view/22a44471-6f25-4bdc-8751-ab6e369ee4d9/image.png)
+![](https://www.lucidchart.com/publicSegments/view/03e5696a-e06e-434b-a408-bacbc01047f9/image.png)
 
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
 
