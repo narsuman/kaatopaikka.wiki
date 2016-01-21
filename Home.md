@@ -1,12 +1,9 @@
 ## Welcome to the kaatopaikka wiki!
 
-## Sika 
-
+# Sika 
 # Lammas
-
-### Koira 
-
-## Kissa
+# Koira 
+# Kissa
 
 
 * moi moi moi
