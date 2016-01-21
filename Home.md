@@ -1,9 +1,9 @@
 ## Welcome to the kaatopaikka wiki!
 
-# Sika 
-# Lammas
-# Koira 
-_Kissa_
+ 
+* [Tästä kissan kotiin](kissan_koti)
+* [Tästä koiran kotiin](koiran_koti)
+* [Tästä lampaan kotiin](lampaan_koti)
 
 
 * moi moi moi
