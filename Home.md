@@ -2,10 +2,10 @@
 
 
 
-| Otus | nimi | paino | korkeus |
-|:---:|:---:|:---:|:---:|
-| Lammas | Mauri | 55 kg | 57 cm | 
-| Koira | Rauno | 45 kg | 57 cm |
+| Otus | nimi | paino | korkeus | Linkki | 
+|:---:|:---:|:---:|:---:|:---:|
+| Lammas | Mauri | 55 kg | 57 cm | https://beta.suomi.fi/fi/ | 
+| Koira | Rauno | 45 kg | 57 cm | |
 | Kissa | Sylvit | 5 kg | 35 cm |
 
  
