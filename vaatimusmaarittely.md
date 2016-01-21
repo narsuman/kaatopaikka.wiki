@@ -66,7 +66,13 @@ Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
 * Mungo consulting Oy, Palvelun tarjoaja
+
+![](https://www.lucidchart.com/publicSegments/view/22a44471-6f25-4bdc-8751-ab6e369ee4d9/image.png)
+
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
+
+
+
 * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
 * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
 * SuurAsiakasA, NordMan Oy, yritysasiakas
