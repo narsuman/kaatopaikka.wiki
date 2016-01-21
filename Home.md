@@ -1,5 +1,10 @@
 ## Welcome to the kaatopaikka wiki!
 
+
+
+| Otus | nimi | paino | korkeus |
+|:---:|:---:|:---:|:---:|
+| Lammas | Mauri | 55 kg | 57 cm | 
  
 * [Tästä kissan kotiin](kissan_koti)
 * [Tästä koiran kotiin](koiran_koti)
