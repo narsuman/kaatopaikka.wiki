@@ -66,29 +66,17 @@ Tunnistetut asiakasprofiilit
 
 ![](https://www.lucidchart.com/publicSegments/view/2efaf7e6-808d-43d3-9b3f-2be7ac07a9f2/image.png)
 
+## Asiakasprofiilit (Customer Profiles)
 
 * [Profiili 1](profiili1)
 * [Profiili 2](profiili2)
 * [Profiili 3](profiili3)
+* [Profiili 4](profiili4)
+* [Profiili 5](profiili5)
+* [Profiili 6](profiili6)
+* [Profiili 7](profiili7)
+* [Profiili 8](profiili8)
 
-
-## Asiakasprofiilit (Customer Profiles)
-
-Esimerkkejä! korvatkaa
-
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
-
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-
-
-## Sidosryhmäkartta (Stakeholder map)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
