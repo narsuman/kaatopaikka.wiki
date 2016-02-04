@@ -64,6 +64,7 @@ Sidosryhmät (esimerkkejä)
 
 Tunnistetut asiakasprofiilit 
 
+![](https://www.lucidchart.com/publicSegments/view/87951fbc-08e2-46de-98c0-1e78a93f7d5a/image.png)
 
 
 
