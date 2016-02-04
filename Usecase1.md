@@ -1,24 +1,11 @@
-Käyttötapauskuvaus-pohja
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## KÄYTTÖTAPAUS - Tunnuksen esto
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
+![](https://www.lucidchart.com/publicSegments/view/d53e2ab4-af40-488b-85ca-934e2e64e49e/image.png)
 
 ###Laatija	Kirjataan laatijan nimi.
 
