@@ -185,24 +185,15 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 1
 
 
-[Use Case 1 - ](UseCase1)
-[Use Case 2 - ](UseCase2)
-[Use Case 3 - ](UseCase3)
-
-
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+* [Use Case 1 - Tunnuksen esto](UseCase1)
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+* [Use Case 2 - ](UseCase2)
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+* [Use Case 3 - ](UseCase2)### Käyttötapaus 4
 
 ## Riskit  (Risks)
 
