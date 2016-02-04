@@ -1,3 +1,13 @@
+[Tästä vaatimusmäärittelyy](vaatimusmaarittely)
+
+
+
+
+
+
+
+
+
 ## Welcome to the kaatopaikka wiki!
 
 
