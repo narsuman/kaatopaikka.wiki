@@ -1,10 +1,18 @@
-## PetCapsule-palvelun vaatimusmäärittely
+# Dokumentista
 
-Dokumentin versionumero 0.1
+Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
+
+tv:NarsuMan
+
+
+
+## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+
+Dokumentin versionumero X.Y
 
 ### Materiaalin luokittelu
 
-Julkinen
+Salattu/Julkinen
 
 ### Oikeudet
 
@@ -56,8 +64,6 @@ Sisällysluettelo ?
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/publicSegments/view/22a44471-6f25-4bdc-8751-ab6e369ee4d9/image.png)
-
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
@@ -66,13 +72,7 @@ Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
 * Mungo consulting Oy, Palvelun tarjoaja
-
-![](https://www.lucidchart.com/publicSegments/view/03e5696a-e06e-434b-a408-bacbc01047f9/image.png)
-
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-
-
-
 * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
 * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
 * SuurAsiakasA, NordMan Oy, yritysasiakas
@@ -93,9 +93,9 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](profiili1)
-  * [Linkki asiakasprofiiliin 2](profiili2)
-  * [Linkki asiakasprofiiliin 3](profiili3)
+  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
