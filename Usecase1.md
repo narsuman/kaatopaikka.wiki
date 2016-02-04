@@ -1,12 +1,5 @@
 ## KÄYTTÖTAPAUS - Tunnuksen esto
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
-## Kuva
-
-![](https://www.lucidchart.com/publicSegments/view/d53e2ab4-af40-488b-85ca-934e2e64e49e/image.png)
-
 ###Laatija	Kirjataan laatijan nimi.
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
