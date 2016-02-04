@@ -127,6 +127,26 @@ ohjelmiston osa-alueita/lohkoja?
 * lorem ipsum
 * Blue Print-kuva ?
 
+## Käyttötapaukset
+
+### Tärkeimmät käyttötapaukset kuvana
+
+
+![](https://www.lucidchart.com/publicSegments/view/d53e2ab4-af40-488b-85ca-934e2e64e49e/image.png)
+
+### Käyttötapaus 1
+
+
+* [Use Case 1 - Tunnuksen esto](UseCase1)
+
+### Käyttötapaus 2
+
+* [Use Case 2 - ](UseCase2)
+
+### Käyttötapaus 3
+
+* [Use Case 3 - ](UseCase2)### Käyttötapaus 4
+
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
@@ -175,25 +195,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-## Käyttötapaukset
 
-### Tärkeimmät käyttötapaukset kuvana
-
-
-![](https://www.lucidchart.com/publicSegments/view/d53e2ab4-af40-488b-85ca-934e2e64e49e/image.png)
-
-### Käyttötapaus 1
-
-
-* [Use Case 1 - Tunnuksen esto](UseCase1)
-
-### Käyttötapaus 2
-
-* [Use Case 2 - ](UseCase2)
-
-### Käyttötapaus 3
-
-* [Use Case 3 - ](UseCase2)### Käyttötapaus 4
 
 ## Riskit  (Risks)
 
