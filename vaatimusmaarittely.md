@@ -67,6 +67,10 @@ Tunnistetut asiakasprofiilit
 ![](https://www.lucidchart.com/publicSegments/view/2efaf7e6-808d-43d3-9b3f-2be7ac07a9f2/image.png)
 
 
+* [Profiili 1](profiili1)
+* [Profiili 2](profiili2)
+* [Profiili 3](profiili3)
+
 
 ## Asiakasprofiilit (Customer Profiles)
 
