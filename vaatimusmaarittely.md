@@ -80,6 +80,8 @@ Tunnistetut asiakasprofiilit
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
+![](https://www.lucidchart.com/publicSegments/view/0c18887f-c0fe-4cb9-a9ff-c45e43364606/image.png)
+
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
